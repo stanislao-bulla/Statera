@@ -1,0 +1,34 @@
+name: APK
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          for z in *.zip; do if [ -f "$z" ]; then unzip -oq "$z"; fi; done
+          if [ -d Statera ]; then cp -r Statera/. .; fi
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: "17" }
+      - uses: gradle/actions/setup-gradle@v5
+        with: { gradle-version: "8.13" }
+      - run: gradle assembleDebug
+      - run: cp app/build/outputs/apk/debug/app-debug.apk Statera.apk
+      - run: |
+          python3 - <<'EOF'
+          import re
+          p = "app/src/main/assets/"
+          read = lambda f: open(p + f, encoding="utf-8").read()
+          html = re.sub(r'<script src="([\w.]+)"></script>', lambda m: "<script>\n" + read(m[1]) + "</script>", read("index.html"))
+          open("Statera.html", "w", encoding="utf-8").write(html)
+          EOF
+      - uses: actions/upload-artifact@v7
+        with: { name: Statera-apk, path: Statera.apk }
+      - run: gh release create "v1.0-${{ github.run_number }}-${{ github.run_attempt }}" Statera.apk Statera.html --target "${{ github.sha }}" --title "Statera 1.0 (${{ github.run_number }})" --notes "Android 7+"
+        env:
+          GH_TOKEN: ${{ github.token }}
