@@ -8,17 +8,12 @@ App gratuita e senza pubblicità che aiuta a disporre il carico su bilici, motri
 
 ## Cosa fa
 
-- **Veicoli:** bilici, motrici da sole (centinate, frigo, furgonate, con sponde, a pianale, ribaltabili), camion con rimorchio, container, cisterne e mezzi americani e australiani. Sotto ogni disegno c'è la lunghezza interna utile.
-- **Imballi:** big bag, octabin, bobine, sacchi, IBC, cassoni, pallet vuoti in pila e molti altri, con misure, altezza e sporgenza. A ogni merce si può dare un nome: resta nella scheda «Personalizzati», con le misure e l'ultimo peso.
-- **Come dispone il carico:** a coppie e al centro, i colli alti verso la cabina e i bassi dietro, merce uguale insieme e, se si può, pesi uguali nella stessa fila. Le bobine stanno fianco a fianco.
-- **Pesi sugli assi:** per bilici e cisterne sono stimati. Se l'asse motore è a rischio, davanti vanno i colli più leggeri o qualche pallet da solo.
-- **Tutto a coppie:** nessun pallet singolo al centro.
-- **Carico unico:** spento, il carico sta stretto e resta posto per altra merce; acceso, si usa tutta la lunghezza libera e il baricentro si avvicina a quello ideale.
-- **Spazio già occupato:** si segna la parte di cassone presa o libera con una linea da trascinare.
-- **Piano di carico:** in 2D, in 3D con un muletto che simula carico e scarico, e in PDF nella lingua che serve.
-- **Merci pericolose (ADR):** una sezione solo orientativa.
+- **Veicoli:** bilici, motrici, camion con rimorchio, container e cisterne, con misure già pronte o personalizzate.
+- **Imballi:** pallet, big bag, octabin, bobine, IBC e molti altri; si possono salvare con un nome proprio.
+- **Disposizione del carico:** distribuisce i pesi, segna il baricentro e, per bilici e cisterne, stima i pesi sugli assi.
+- **Piano di carico:** in 2D, in 3D e in PDF.
 
-I dati salvati (veicoli, nomi delle merci) restano sul telefono e si cancellano se si disinstalla l'app.
+I dati salvati restano sul telefono e si cancellano se si disinstalla l'app.
 
 ## Avvertenza
 
@@ -38,17 +33,12 @@ Free, ad-free app that helps arrange cargo on semi-trailers, rigid trucks, truck
 
 ## What it does
 
-- **Vehicles:** semi-trailers, rigid trucks (curtain-sided, reefer, box, dropside, flatbed, tipper), trucks with trailers, containers, tankers, and American and Australian combinations. The usable inner length is shown under every drawing.
-- **Packaging:** big bags, octabins, reels, sacks, IBCs, boxes, stacks of empty pallets and many more, with size, height and overhang. Goods can be given a name: it stays in the “My own” tab, with sizes and last weight.
-- **How it places the load:** in pairs and centred, tall items towards the cab and low ones behind, equal goods together and, where possible, equal weights in the same row. Reels stand side by side.
-- **Axle loads:** estimated for semi-trailers and tankers. If the drive axle is at risk, lighter items or a few single pallets go to the front.
-- **All in pairs:** no single pallets in the middle.
-- **Single load:** off, the load stands tight and leaves room for more goods; on, the whole free length is used and the centre of gravity moves closer to the ideal.
-- **Space already taken:** the taken or free part of the body is marked by dragging a line.
-- **Loading plan:** in 2D, in 3D with a forklift that simulates loading and unloading, and as a PDF in the language you need.
-- **Dangerous goods (ADR):** a section for orientation only.
+- **Vehicles:** semi-trailers, rigid trucks, trucks with trailers, containers and tankers, with ready-made or custom sizes.
+- **Packaging:** pallets, big bags, octabins, reels, IBCs and many more; they can be saved under your own name.
+- **Load layout:** spreads the weight, marks the centre of gravity and, for semi-trailers and tankers, estimates axle loads.
+- **Loading plan:** in 2D, in 3D and as a PDF.
 
-Saved data (vehicles, names of goods) stays on the phone and is erased if the app is uninstalled.
+Saved data stays on the phone and is erased if the app is uninstalled.
 
 ## Disclaimer
 
